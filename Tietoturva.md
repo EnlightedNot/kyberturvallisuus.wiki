@@ -23,4 +23,8 @@ tietovarastoihin eivät katkea liian pitkäksi ajaksi.
 Ulkopuoliset henkilöt eivät pääse luvatta käyttämään laitteistoja tai tietoverkkoja.
 
 ## Kiistämättömyys
-Tiedetään kuka tietojärjestelmiä käyttää ja voidaan osoittaa kuka teki muutoksia tietoihin tai katseli niitä.
+Tiedetään kuka tietojärjestelmiä käyttää ja voidaan osoittaa kuka teki muutoksia tietoihin tai katseli niitä. -> lokijärjestelmä ja
+sähköinen tunnistus eli autentikaatio (authentication).
+
+# Riskien hallinta
+Tietoturvallisuuden ylläpito on osa riskien hallintaa. Siihen kuuluu ri
