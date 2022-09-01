@@ -21,3 +21,6 @@ tietovarastoihin eivät katkea liian pitkäksi ajaksi.
 
 ## Pääsynvalvonta
 Ulkopuoliset henkilöt eivät pääse luvatta käyttämään laitteistoja tai tietoverkkoja.
+
+## Kiistämättömyys
+Tiedetään kuka tietojärjestelmiä käyttää ja voidaan osoittaa kuka teki muutoksia tietoihin tai katseli niitä.
