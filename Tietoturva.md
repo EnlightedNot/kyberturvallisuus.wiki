@@ -49,3 +49,5 @@ Miten usein riski todennäköisesti realisoituu esim.
 * N. viiden vuoden sisällä 1 pistettä
 * Vuoden parin välein 2 pistettä
 * Useammin 3 pistettä
+
+![Riskienevaluointi](https://user-images.githubusercontent.com/88777556/187872499-4cd6bc92-c53e-40aa-9207-c7ee7f02cfc9.png)
