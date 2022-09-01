@@ -36,10 +36,16 @@ Mitä vahinkoja on tapahtunut ja mitä voisi tapahtua -> realisoituneet riskit s
 ## Vaikutusten arviointi
 Mitä vahingon tapahtumien aiheuttaa organisaatiolle. Luokitus apuna:
 
-*Hyväksyttävä riski
-*Tavanomainen riski
-*Sietämätön riski
+*Hyväksyttävä riski -> ei vaikutusta toimintaan
+*Tavanomainen riski -> haittaa toimintaa, taloudellisia menetyksiä
+*Sietämätön riski -> toiminta keskeytyy tai päätös kokonaan, suuria taloudellisia menetyksiä, kenties konkurssi
 
 Luokitus voi olla moniportainen tai yksinkertaistettu, kuten edellä.
 
 ## Riskin realisoitumisen todennäköisyys
+Miten usein riski todennäköisesti realisoituu esim.
+
+* Äärimmäisen harvoin 0 pistettä
+* N. viiden vuoden sisällä 1 pistettä
+* Vuoden parin välein 2 pistettä
+* Useammin 3 pistettä
