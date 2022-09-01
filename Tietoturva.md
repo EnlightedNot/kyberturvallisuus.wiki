@@ -70,3 +70,8 @@ ylläpitävät kampusalueen verkkoja. Internet-yhteyksistä  vastaa 3 vuoden vä
 ![Tietoturvallisuus Raseko](https://user-images.githubusercontent.com/88777556/187895183-dadde531-3885-45f8-a777-7f6d4cc04b71.png)
 
 # Riskikartoitus
+Tehtävänäsi on lähteä ryhmäsi kanssa miettimään riskejä:
+* "Mikä tapahtuma voisi vaarantaa tietoturvallisuuden?"
+* "Mihin tietoturvallisuuden osa-alueeseen tai -alueisiin se vaikuttaisi?"
+
+Kartoituksen apuvälineenä käytetään miellekarttoja (mind map), jolloin tapahtumien (incident) väliset yhteydet saadaan näkyviin.
