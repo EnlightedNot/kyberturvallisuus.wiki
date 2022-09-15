@@ -12,6 +12,12 @@ Varmuuskopioinnin suunnittelussa huomioitava:
 
 Palauttaminen:
 
-Differentaalivarmistusstrategiassa palautetaan ensin täys varmistus ja sitten viimeinen differentiaalivarmistus. Ajan myötä differentiaal9varmistusten ottamisen tarvittava aika kasvaa ja kaikkia järjestelmiä ei voi käyttää silloin kun varmistusta ollaan ottamassa
+**Differentaalivarmistusstrategiassa** palautetaan ensin täys varmistus ja sitten viimeinen differentiaalivarmistus. Ajan myötä differentiaal9varmistusten ottamisen tarvittava aika kasvaa ja kaikkia järjestelmiä ei voi käyttää silloin kun varmistusta ollaan ottamassa
 
-Inkrementaalivarmistuksessa palautetaan ensin täysvarmistus ja kaikki inkrementaalivarmistukset samassa järjestyksessä kuin ne on otettu. Päivittäisen inkrementaalivarmistuksen vaatima aika pysyy "lyhyenä"", mutta palautusaika yleensä pidempi kuin viimeisen differentiaalivarmistuksen tekniikassa.
+**Inkrementaalivarmistuksessa** palautetaan ensin täysvarmistus ja kaikki inkrementaalivarmistukset samassa järjestyksessä kuin ne on otettu. Päivittäisen inkrementaalivarmistuksen vaatima aika pysyy "lyhyenä"", mutta palautusaika yleensä pidempi kuin viimeisen differentiaalivarmistuksen tekniikassa.
+
+
+## Miten hoidetaan varmistusten välillä lisätyt tai muutetut tiedot
+
+Varmistusten välillä muuttuneet tiedot eivät sisälly varmuuskopioihin. Niiden säilymistä voidaan turvata.
+1. Vikasietoisilla levyalijärjestelmillä -> **RAID** (Redudant Array of Inexpensive Disks) esim. peilaus (mirroring) tai kahdennus
