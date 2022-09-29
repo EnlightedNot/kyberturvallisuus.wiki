@@ -34,5 +34,5 @@ Kaikkien palvelutunnusten salasana on 'Q2werty'.
 Tietokantapalvelimien paikalliseen palomuuriin on tehty sääntö 'SQL Server', joka sallii sisääntulevan liikenteen 'TCP'-porttiin '1433'.
 
 Name|Group|Profile|Enabled|Action|Override|Program|Local Address|Remote Address|Protocol|Local Port|Remote Port|Authorized Users|Authorized Computers|Authorized Local Principals|Local User Owner|Application Package|
-|---|---|---|---|---|---|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 SQLServer||Domain|Yes|Allow|No|Any|Any|Any|TCP|1443|Any|Any|Any|Any|Any|Any|
