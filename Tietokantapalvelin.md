@@ -19,4 +19,4 @@ Asennuksen initiaalitiedosto: C:\Program Files\Microsoft SQL Server\150\Setup Bo
 Täydellinen konfiguraatio löytyy: https://github.com/EnlightedNot/kyberturvallisuus/blob/main/SQLServerConfiguration
 
 ## SQL Server palvelutilit
-Tietokantapalvelimien keskitettyä hallintaa varten luotiin seuraavat tunnukset: 
+Tietokantapalvelimien keskitettyä hallintaa varten luotiin seuraavat tunnukset: https://github.com/EnlightedNot/kyberturvallisuus/blob/main/Palvelutilit
