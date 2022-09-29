@@ -36,3 +36,5 @@ Tietokantapalvelimien paikalliseen palomuuriin on tehty sääntö 'SQL Server', 
 Name|Group|Profile|Enabled|Action|Override|Program|Local Address|Remote Address|Protocol|Local Port|Remote Port|Authorized Users|Authorized Computers|Authorized Local Principals|Local User Owner|Application Package|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 SQLServer||Domain|Yes|Allow|No|Any|Any|Any|TCP|1443|Any|Any|Any|Any|Any|Any|
+
+Palomuurisäännön asetukset löytyvät [tästä](https://github.com/EnlightedNot/kyberturvallisuus/blob/main/FirewallRuleSQLserver.txt)
