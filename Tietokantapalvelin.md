@@ -19,4 +19,16 @@ Asennuksen initiaalitiedosto: C:\Program Files\Microsoft SQL Server\150\Setup Bo
 Täydellinen konfiguraatio löytyy: https://github.com/EnlightedNot/kyberturvallisuus/blob/main/SQLServerConfiguration
 
 ## SQL Server palvelutilit
-Tietokantapalvelimien keskitettyä hallintaa varten luotiin seuraavat tunnukset: https://github.com/EnlightedNot/kyberturvallisuus/blob/main/Palvelutilit
+Tietokantapalvelimien keskitettyä hallintaa varten luotiin seuraavat tunnukset:
+
+| Name    | Type    | Description |    
+|---|---|---|
+DBagent    | User    | Hallinta-agentti    
+DBAnalysis    |User | SQL analysis services
+DBIntegration |    User    | SQL integration services    
+DBserver |    User    | SQL server database services   	
+
+Kaikkien palvelutunnusten salasana on 'Q2werty'.
+
+## Palomuuri
+Tietokantapalvelimien paikalliseen palomuuriin on tehty sääntö 'SQL Server', joka sallii sisääntulevan liikenteen 'TCP'-porttiin '1433'.
