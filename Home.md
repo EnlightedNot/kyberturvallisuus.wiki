@@ -12,4 +12,4 @@ Tietoturvallisuuden ja tietosuojan harjoitukset tehdään VMware-virtuaaliympär
 
 
 
-![VMWare-verkko](https://user-images.githubusercontent.com/88777556/187846935-035dfa26-7e1b-48ec-a150-89fd5366fe5b.png)
+![VMWare-verkko](https://user-images.githubusercontent.com/88777556/192960432-85545ec8-2bd0-4ccc-8fe3-a14e2dbd27a8.png)
