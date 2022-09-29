@@ -40,3 +40,19 @@ Name|Group|Profile|Enabled|Action|Override|Program|Local Address|Remote Address|
 SQLServer||Domain|Yes|Allow|No|Any|Any|Any|TCP|1443|Any|Any|Any|Any|Any|Any|
 
 Palomuurisäännön asetukset löytyvät [tästä](https://github.com/EnlightedNot/kyberturvallisuus/blob/main/FirewallRuleSQLserver.txt)
+
+## SQL Server protokollat
+Palvelimelle on käytössä seuraavat protokollat:
+
+Protocol Name|Status
+|---|---|
+Shared Memory|Enabled
+Named Pipes|Enabled
+TCP/IP|Enabled
+
+Name|Order|Enabled
+|---|---|---|
+Shared Memory|1|Enabled
+TCP/IP|2|Enabled
+Named Pipes|3|Enabled
+
