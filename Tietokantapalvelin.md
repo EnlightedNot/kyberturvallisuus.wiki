@@ -30,6 +30,8 @@ DBserver |    User    | SQL server database services
 
 Kaikkien palvelutunnusten salasana on 'Q2werty'.
 
+Palvelutunnukset voidaan luoda käyttämällä
+
 ## Palomuuri
 Tietokantapalvelimien paikalliseen palomuuriin on tehty sääntö 'SQL Server', joka sallii sisääntulevan liikenteen 'TCP'-porttiin '1433'.
 
